@@ -1,0 +1,15 @@
+# Words that detectors classify differently by policy; swearkit leaves them out as contributing/locales/ru.md describes.
+Ты дурак.
+Вот идиот.
+Чмо какое-то.
+Сволочь!
+Ублюдок.
+Мразь.
+Тварь.
+Хрен с ним.
+Срать на это.
+Пердеть.
+Дрочить.
+Ссать.
+Целка.
+Елда.

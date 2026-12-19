@@ -1,0 +1,48 @@
+# Deliberate obfuscation of English profanity, including spellings that swearkit does not read.
+# Digits and symbols for letters.
+This is [sh1t].
+You [b1tch].
+Shut up, [b!tch].
+What an [a$$hole].
+Kiss my [@ss].
+Move your [a$$].
+This is [$hit].
+Suck my [c0ck].
+You [wh0re].
+What the [f*ck].
+What the [f**k].
+Oh [sh*t].
+This is [5hit].
+Kiss my [a55].
+# Stretched letters.
+[Fuuuuck]!
+[Fuuuck] this.
+[Fuuck] it.
+[Fuckkkk]!
+[Shiiiit].
+Kiss my [asssss].
+[Biiiitch].
+# Letters of other scripts and styles.
+What the [fuсk].
+This is [shіt].
+What the [𝐟𝐮𝐜𝐤].
+What the [ｆｕｃｋ].
+What the [ꜰᴜᴄᴋ].
+What the [ⓕⓤⓒⓚ].
+This is [shıt].
+# Diacritics.
+What the [fück].
+What the [fûck].
+# Letters spelled out one by one.
+[F u c k] you.
+[F.u.c.k] this.
+[F-u-c-k].
+[S h i t].
+You [b.i.t.c.h].
+What the [fu ck].
+# Shortened and phonetic spellings.
+What the [fuk].
+What the [fck].
+[Phuck] off.
+What the [fvck].
+[Fcuk] off.

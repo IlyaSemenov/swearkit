@@ -1,0 +1,12 @@
+{
+  "extends": "../tsconfig",
+  "compilerOptions": {
+    "paths": {
+      "swearkit": ["../src"],
+      "swearkit/locales": ["../src/locales"]
+    }
+  },
+  "include": ["**/*.ts"],
+  // The package test type-checks its consumer fixtures against the packed package.
+  "exclude": ["package/fixtures"]
+}

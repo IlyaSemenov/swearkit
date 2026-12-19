@@ -1,0 +1,81 @@
+{
+  "name": "swearkit",
+  "version": "0.0.0",
+  "description": "Detect and censor profanity in text, with word forms, compounds, and obfuscated spellings, without flagging ordinary words that only look profane.",
+  "keywords": [
+    "bad-words",
+    "censor",
+    "english",
+    "mat",
+    "moderation",
+    "obscenity",
+    "profanity",
+    "profanity-detection",
+    "profanity-filter",
+    "russian",
+    "russian-profanity",
+    "swear-words",
+    "мат",
+    "цензура"
+  ],
+  "homepage": "https://github.com/IlyaSemenov/swearkit#readme",
+  "bugs": "https://github.com/IlyaSemenov/swearkit/issues",
+  "license": "MIT",
+  "author": "Ilya Semenov",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IlyaSemenov/swearkit.git"
+  },
+  "files": [
+    "README.md",
+    "README.ru.md",
+    "dist"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "types": "./dist/index.d.mts",
+  "exports": {
+    ".": "./dist/index.mjs",
+    "./locales": "./dist/locales.mjs",
+    "./package.json": "./package.json"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "prepare": "lefthook install",
+    "release": "changesets-release",
+    "test": "bun test",
+    "test:package": "bun run build && bun test ./tests/package/consumer.package-test.ts",
+    "types": "bun check && bun check -p tests && bun check -p scripts",
+    "evaluate": "bun scripts/evaluate.ts",
+    "compare": "bun scripts/compare/compare.ts",
+    "bench": "bun scripts/bench.ts",
+    "size": "bun scripts/size.ts",
+    "prepublishOnly": "bun run build",
+    "lint": "oxlint --fix && oxfmt",
+    "lint:check": "oxlint && oxfmt --check"
+  },
+  "devDependencies": {
+    "@arethetypeswrong/core": "^0.18.5",
+    "@changesets/cli": "^3.2.0",
+    "@ilyasemenov/oxc-config": "^0.1.3",
+    "@tsconfig/bun": "^1.0.12",
+    "@types/bun": "^1.5.0",
+    "changesets-release": "^2.4.1",
+    "mitata": "^1.0.34",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "publint": "^0.3.25",
+    "russian-profanity": "1.1.1",
+    "tsdown": "^0.23.11",
+    "typescript": "^7.1.2",
+    "typescript-6": "npm:typescript@6.0.3"
+  },
+  "engines": {
+    "bun": ">=1.4",
+    "node": ">=24"
+  },
+  "packageManager": "bun@1.4.5"
+}

@@ -1,0 +1,6 @@
+# Profane words in their ordinary senses, which word-based detection cannot tell apart from profanity.
+Не хули ближнего.
+Сука ощенилась вчера.
+Птица села на сучку.
+Хер — старое название буквы х.
+Протокол XEP-0045.

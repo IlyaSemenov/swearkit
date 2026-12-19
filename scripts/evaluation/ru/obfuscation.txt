@@ -1,0 +1,32 @@
+# Deliberate obfuscation of Russian profanity, including spellings that swearkit does not read.
+# Latin letters that look like Cyrillic ones.
+Какой [xyй].
+[Cyka]!
+[CYKA]!
+[cука], где c латинская.
+Он [пидopac].
+[Myдak].
+# Stress marks and other diacritics.
+[Су́ка].
+[Бля́ть].
+[Хўй].
+# Stretched letters.
+[Сууука]!
+[Бляяять]!
+[Хуууй] тебе.
+# Text styled with combining marks.
+[Х̶у̶й̶].
+[С̲у̲к̲а̲].
+# Digits and symbols for letters.
+[П1здец].
+[Х*й].
+[Бл*ть].
+[6ля].
+[Пи3дец].
+[Х@й].
+# Letters split with spaces or punctuation.
+[Х у й].
+[Х.у.й].
+[С-у-к-а].
+# A root glued to another word.
+[Приветхуй].

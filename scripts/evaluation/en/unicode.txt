@@ -1,0 +1,25 @@
+# Unicode and punctuation edge cases.
+[FUCK]!
+[FuCk].
+[fuck]!
+([shit])
+"[cunt]"
+[fuck]_you
+[fuck]-you
+you.[fuck]
+[fuck]’s sake
+[shit]!!!
+🙂[fuck]🙂
+#[fuck]
+[fuck]123
+123[shit]
+[fuckfuck]
+[f\u00aduck] with a soft hyphen
+[s\u200dhit] with a zero-width joiner
+[f\u200buck] with a zero-width space
+[s̶h̶i̶t̶] in strikethrough
+[ｓｈｉｔ] in fullwidth
+A word that ends a line: [shit]
+[Fuck]\u200e with a direction mark
+Café, naïve, and résumé stay ordinary.
+Assessment\u00ad and class\u200bic stay ordinary.

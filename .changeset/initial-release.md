@@ -1,0 +1,5 @@
+---
+swearkit: major
+---
+
+Initial release.

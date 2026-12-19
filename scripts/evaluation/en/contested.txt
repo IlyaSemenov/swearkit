@@ -1,0 +1,23 @@
+# Words that detectors classify differently by policy; swearkit leaves them out as contributing/locales/en.md describes.
+Go to hell.
+Bloody hell.
+God damned.
+You prick.
+That's gay.
+A fag break.
+Don't be a retard.
+He's a homo.
+Look at those boobs.
+Watch porn.
+Have sex.
+Nice dildo.
+Your balls.
+Screw you.
+That sucks.
+Kiss my butt.
+WTF is this?
+STFU.
+He's a jerk.
+You idiot.
+She's a hooker.
+Cum on my face.
