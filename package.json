@@ -1,6 +1,6 @@
 {
   "name": "swearkit",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "description": "Detect and censor profanity in text, with word forms, compounds, and obfuscated spellings, without flagging ordinary words that only look profane.",
   "keywords": [
     "bad-words",
