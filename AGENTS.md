@@ -8,16 +8,6 @@ Read [README.md](README.md) completely before changing the public API, package b
 
 Before starting a task, find the documents that cover it in the [project documentation](CONTRIBUTING.md#documentation) and read them.
 
-## Release status
-
-The package is at version 0.0.0 and has no users; remove this section with the initial release.
-
-- Judge a change only by the contract it produces.
-  Do not compare behavior with previous revisions, call changes breaking, or add compatibility paths, migration notes, or deprecations.
-- Do not add changesets: the pending initial release covers every change.
-- Keep the history to the single commit of the initial release and amend it with every change: do not add commits, split a task into commits, or propose commit messages.
-- Code, tests, and user documentation of a change may land in separate steps; they must agree by the initial release.
-
 ## Scope
 
 - Keep production code in `src/`.
